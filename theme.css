@@ -857,7 +857,6 @@ button.mod-warning { border-color: rgba(240, 128, 128, 0.45); color: var(--ul2-d
 .task-list-item.is-checked {
   color:           rgba(140, 175, 205, 0.50);
   text-decoration: line-through;
-  text-decoration-color: rgba(140, 175, 205, 0.35);
 }
 
 /* ══════════════════════════════════════════════════════════════
@@ -1171,11 +1170,13 @@ button.mod-warning { border-color: rgba(240, 128, 128, 0.45); color: var(--ul2-d
    ACESSIBILIDADE & MOBILE
    ══════════════════════════════════════════════════════════════ */
 
-/* Exceção sancionada pelas diretrizes: !important aqui garante que
-   prefers-reduced-motion vença transições de qualquer plugin de terceiros,
-   não apenas as deste tema. */
+/* Desativa as transições e animações definidas por este tema.
+   Não alcança CSS de terceiros — isso exigiria !important. */
 @media (prefers-reduced-motion: reduce) {
-  * { transition-duration: 0ms !important; animation-duration: 0ms !important; }
+  :root {
+    --ul2-transition-speed: 0ms;
+  }
+  * { transition-duration: 0ms; animation-duration: 0ms; }
 }
 
 @media screen and (max-width: 768px) {
