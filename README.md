@@ -36,9 +36,9 @@ Unsent Letters is a theme for [Obsidian](https://obsidian.md) built for drafting
 
 It has four color presets (each with a dark and a light variant), typewriter-style headings, focus tools and an interface you can change entirely from the Style Settings plugin, without touching CSS.
 
-| Dark                            | Light                             |
-| ------------------------------- | --------------------------------- |
-| ![Dark](./Screenshots/Dark.png) | ![Light](./Screenshots/Light.png) |
+| Dark                                  | Light                                   |
+| ------------------------------------- | --------------------------------------- |
+| ![Dark](.github/Screenshots/Dark.png) | ![Light](.github/Screenshots/Light.png) |
 
 ## Features
 
