@@ -26,7 +26,7 @@ An icy, low-glare theme for Obsidian, made for long writing sessions.
 
 <br><br>
 
-<img src="./Screenshots/Main.png" width="760px" />
+<img src=".github/Screenshots/Main.png" width="760px" />
 
 </div>
 
@@ -35,10 +35,6 @@ An icy, low-glare theme for Obsidian, made for long writing sessions.
 Unsent Letters is a theme for [Obsidian](https://obsidian.md) built for drafting, not for first impressions. The defaults are tuned for reading and writing after hours of use: a measured line length, a line height that isn't loose, text contrast well above WCAG AAA but short of glare, and a few aids that keep your eyes on the line you're writing.
 
 It has four color presets (each with a dark and a light variant), typewriter-style headings, focus tools and an interface you can change entirely from the Style Settings plugin, without touching CSS.
-
-| Dark                                  | Light                                   |
-| ------------------------------------- | --------------------------------------- |
-| ![Dark](.github/Screenshots/Dark.png) | ![Light](.github/Screenshots/Light.png) |
 
 ## Features
 
@@ -58,10 +54,10 @@ It has four color presets (each with a dark and a light variant), typewriter-sty
 
 ### Icons
 
-A typewriter and a snowflake, drawn for this theme as 24px line icons.
+A typewriter, a snowflake and a crystal, drawn for this theme as 24px line icons.
 
 - **Callouts:** `> [!typewriter]` (aliases `draft`, `manuscript`) and `> [!snowflake]` (aliases `frost`, `winter`)
-- **Horizontal rules:** `---` renders as a scene break with a snowflake in the middle
+- **Horizontal rules:** `---` renders as a scene break with a crystal in the middle, in the accent color
 - **Note titles:** a small typewriter before the inline title. You can switch it to the snowflake or turn it off
 - **Word count:** a typewriter in the status bar pill
 
@@ -75,12 +71,12 @@ A typewriter and a snowflake, drawn for this theme as 24px line icons.
 
 Pick one in **Style Settings → Color presets**. Every preset follows Obsidian's Appearance setting.
 
-| Preset                          | Dark                                              | Light                                                                  |
-| ------------------------------- | ------------------------------------------------- | ---------------------------------------------------------------------- |
-| **Frozen Typewriter** (default) | Arctic blue-black surfaces with ice-blue accents. | Warm cream surfaces with pink, gold and wine accents ("Killer Queen"). |
-| **Strawberry**                  | Soft pink on a warm berry-charcoal base.          | Pink-tinted paper with a strawberry accent.                            |
-| **Purple-haze**                 | Vivid violet on deep purple surfaces.             | Lavender paper with an intense purple accent.                          |
-| **Blackout**                    | Near-black and silver greys, muted status colors. | Light grey paper with graphite ink.                                    |
+| Preset                          | Dark                                              | Light                                                 |
+| ------------------------------- | ------------------------------------------------- | ----------------------------------------------------- |
+| **Frozen Typewriter** (default) | Navy surfaces with teal accents.                  | Cool grey-green paper with teal accents and navy ink. |
+| **Strawberry**                  | Soft pink on a warm berry-charcoal base.          | Pink-tinted paper with a strawberry accent.           |
+| **Purple-haze**                 | Vivid violet on deep purple surfaces.             | Lavender paper with an intense purple accent.         |
+| **Blackout**                    | Near-black and silver greys, muted status colors. | Light grey paper with graphite ink.                   |
 
 A preset replaces the whole palette and wins over any color you saved in Style Settings. If you want to tune colors by hand, use the Frozen Typewriter preset: the color pickers only apply to it, and they always show its defaults.
 
@@ -107,7 +103,7 @@ Everything lives in Style Settings, in collapsible sections:
 | **Writing aids**     | Focus dim and blur, cursor, typewriter padding, paper grain, dialogue and comment colors                                       |
 | **Content elements** | Links, blockquotes, code, callouts, tags, tables and tasks                                                                     |
 | **Interface**        | Tabs, file explorer, status bar, buttons and modals                                                                            |
-| **Icons**            | Note title icon (typewriter, snowflake or none); toggles for the snowflake rule and the word count icon                        |
+| **Icons**            | Note title icon (typewriter, snowflake or none); toggles for the scene-break ornament and the word count icon                  |
 | **Features**         | Toggles for focus dimming, breathing cursor, paper grain, pane frame, hover effects, status bar and ribbon                     |
 
 Defaults, if you want to know where you're starting from:
@@ -124,7 +120,7 @@ Defaults, if you want to know where you're starting from:
 
 ## Accessibility and performance
 
-- Body text sits at roughly 10.5–12.5:1 contrast in every preset (WCAG AAA asks for 7:1). Muted text is at least 6:1, faint text at least 4.2:1, and headings, links and callout colors at least 4.8:1.
+- Body text sits at roughly 10.5–13:1 contrast in every preset (WCAG AAA asks for 7:1). Muted text is at least 6:1, faint text at least 3.9:1, and headings, links and callout colors at least 4.8:1.
 - No pure black or white. Dark surfaces are deep but not void, light surfaces are tinted paper.
 - Selected text keeps the normal text color so it stays readable.
 - `prefers-reduced-motion` is respected: transitions and the breathing cursor are turned off.
