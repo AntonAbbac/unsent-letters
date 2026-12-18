@@ -17,7 +17,7 @@ settings:
     allowEmpty: false
     default: "ul2-preset-frost"
     options:
-      - label: "Frozen Typewriter - icy blue / warm paper (default)"
+      - label: "Frozen Typewriter - navy & teal / cool paper (default)"
         value: "ul2-preset-frost"
       - label: "Strawberry - soft pinks"
         value: "ul2-preset-strawberry"
@@ -43,40 +43,40 @@ settings:
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#faf3ea'
-    default-dark: '#0d1821'
+    default-light: '#ebecea'
+    default-dark: '#0d1b2a'
 
   - id: ul2-bg-1
     title: "Surface 1 (alt panels, modals, search)"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#f6ecdf'
-    default-dark: '#111e2b'
+    default-light: '#e4e6e3'
+    default-dark: '#111f30'
 
   - id: ul2-bg-2
     title: "Surface 2 (sidebars)"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#f2e3d3'
-    default-dark: '#162435'
+    default-light: '#dfe0dd'
+    default-dark: '#15263a'
 
   - id: ul2-bg-3
     title: "Surface 3 (controls)"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#ecd7c4'
-    default-dark: '#1c2d40'
+    default-light: '#d2d6d6'
+    default-dark: '#1b2c3f'
 
   - id: ul2-bg-4
     title: "Surface 4 (controls hover)"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#e3c6b0'
-    default-dark: '#243448'
+    default-light: '#c4cbcf'
+    default-dark: '#26394f'
 
   - id: ul2-g-brand
     title: "Accent & frost"
@@ -89,47 +89,47 @@ settings:
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#a01d52'
-    default-dark: '#a8d8f0'
+    default-light: '#17697c'
+    default-dark: '#66d9d7'
 
   - id: ul2-frost-color
     title: "Frost tint"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#7d5512'
-    default-dark: '#bddcf2'
+    default-light: '#2b4660'
+    default-dark: '#97e0df'
 
   - id: ul2-accent-rgb
     title: "Accent (RGB, for translucent UI)"
     type: variable-themed-color
     format: rgb-values
-    default-light: '#d63d76'
-    default-dark: '#a8d8f0'
+    default-light: '#1f879b'
+    default-dark: '#66d9d7'
 
   - id: ul2-text-on-accent
     title: "Text on accent"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#faf3ea'
-    default-dark: '#0d1821'
+    default-light: '#ebecea'
+    default-dark: '#0d1b2a'
 
   - id: ul2-selection-bg
     title: "Text selection background"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#a01d5247'
-    default-dark: '#a8d8f047'
+    default-light: '#17697c47'
+    default-dark: '#66d9d747'
 
   - id: ul2-caret-color
     title: "Caret color"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#a01d52'
-    default-dark: '#c8e8ff'
+    default-light: '#17697c'
+    default-dark: '#97e0df'
 
   - id: ul2-g-text
     title: "Text"
@@ -142,48 +142,48 @@ settings:
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#38282f'
-    default-dark: '#c5d6e6'
+    default-light: '#152638'
+    default-dark: '#d9dcda'
 
   - id: ul2-text-muted
     title: "Muted text"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#3a262ec2'
-    default-dark: '#b4d2ebb2'
+    default-light: '#0d1b2abd'
+    default-dark: '#dfe0ddad'
 
   - id: ul2-text-faint
     title: "Faint text"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#5a414bbd'
-    default-dark: '#8cafcdad'
+    default-light: '#28405aad'
+    default-dark: '#8aa2bbc7'
 
   - id: ul2-bold-color
     title: "Bold text"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#2a1a22'
-    default-dark: '#c5dae6'
+    default-light: '#0a1623'
+    default-dark: '#eceeeb'
 
   - id: ul2-italic-color
     title: "Italic text"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#3c2630eb'
-    default-dark: '#c4e4fcdb'
+    default-light: '#0d1b2aeb'
+    default-dark: '#dfe0dde0'
 
   - id: ul2-highlight-bg
     title: "Highlight (==mark==) background"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#d63d7629'
-    default-dark: '#a8d8f02e'
+    default-light: '#58bbcb4c'
+    default-dark: '#66d9d72e'
 
   - id: ul2-g-links
     title: "Links & tags"
@@ -196,40 +196,40 @@ settings:
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#a01d52'
-    default-dark: '#a8d8f0'
+    default-light: '#17697c'
+    default-dark: '#66d9d7'
 
   - id: ul2-link-hover
     title: "Link hover color"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#7d5512'
-    default-dark: '#c8e8ff'
+    default-light: '#2b4660'
+    default-dark: '#97e0df'
 
   - id: ul2-link-external
     title: "External link color"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#a3283fd9'
-    default-dark: '#bae4ffe0'
+    default-light: '#266282e6'
+    default-dark: '#97e0dfe6'
 
   - id: ul2-link-unresolved
     title: "Unresolved link color"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#5a414bbd'
-    default-dark: '#8cafd2ad'
+    default-light: '#405874b2'
+    default-dark: '#8aa2bbb2'
 
   - id: ul2-tag-color
     title: "Tag color"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#a01d52'
-    default-dark: '#a8d8f0'
+    default-light: '#17697c'
+    default-dark: '#66d9d7'
 
   - id: ul2-g-lines
     title: "Borders & rules"
@@ -242,64 +242,64 @@ settings:
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#b8862f38'
-    default-dark: '#64a0d22e'
+    default-light: '#40587433'
+    default-dark: '#58789e47'
 
   - id: ul2-border-soft
     title: "Border (soft)"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#b8862f61'
-    default-dark: '#78b4e652'
+    default-light: '#40587461'
+    default-dark: '#58789e80'
 
   - id: ul2-border-glow
     title: "Border (focus glow)"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#d63d768c'
-    default-dark: '#a8d8f080'
+    default-light: '#1f879b8c'
+    default-dark: '#66d9d780'
 
   - id: ul2-ice-faint
     title: "Hover wash (faint)"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#d63d760f'
-    default-dark: '#a8d8f00f'
+    default-light: '#1f879b0f'
+    default-dark: '#66d9d70f'
 
   - id: ul2-ice-soft
     title: "Hover wash (soft)"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#d63d7621'
-    default-dark: '#a8d8f024'
+    default-light: '#1f879b21'
+    default-dark: '#66d9d724'
 
   - id: ul2-ice-medium
     title: "Link underline color"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#d63d7642'
-    default-dark: '#a8d8f047'
+    default-light: '#1f879b42'
+    default-dark: '#66d9d747'
 
   - id: ul2-hr-color
     title: "Horizontal rule color"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#d63d7642'
-    default-dark: '#a8d8f047'
+    default-light: '#1f879b42'
+    default-dark: '#66d9d747'
 
   - id: ul2-quote-border
     title: "Blockquote bar color"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#a01d52'
-    default-dark: '#a8d8f0'
+    default-light: '#17697c'
+    default-dark: '#66d9d7'
 
   - id: ul2-g-status
     title: "Callout & status colors"
@@ -312,24 +312,24 @@ settings:
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#1b7962'
-    default-dark: '#7de8d8'
+    default-light: '#217a75'
+    default-dark: '#58bbcb'
 
   - id: ul2-aurora-violet
     title: "Violet (abstract, question)"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#7a4fa0'
-    default-dark: '#b8a0f0'
+    default-light: '#54609e'
+    default-dark: '#9aa8e8'
 
   - id: ul2-aurora-amber
     title: "Amber (warning)"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#896423'
-    default-dark: '#f0d87a'
+    default-light: '#8a6d1f'
+    default-dark: '#e0c98a'
 
   - id: ul2-danger
     title: "Danger / error"
@@ -337,15 +337,15 @@ settings:
     format: hex
     opacity: true
     default-light: '#a3283f'
-    default-dark: '#f08080'
+    default-dark: '#e88a8a'
 
   - id: ul2-success
     title: "Success"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#3c774d'
-    default-dark: '#80e8c0'
+    default-light: '#2f7a52'
+    default-dark: '#7fd8a8'
 
   - id: ul2-g-writingcolors
     title: "Writing aids"
@@ -358,16 +358,16 @@ settings:
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#896423'
-    default-dark: '#f0d87a'
+    default-light: '#8a6d1f'
+    default-dark: '#e0c98a'
 
   - id: ul2-comment-color
     title: "Draft comment color"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#1b7962'
-    default-dark: '#7de8d8'
+    default-light: '#217a75'
+    default-dark: '#97e0df'
 
   - id: ul2-g-headingcolors
     title: "Heading colors"
@@ -380,48 +380,48 @@ settings:
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#2a1a22'
-    default-dark: '#c4dae5'
+    default-light: '#0d1b2a'
+    default-dark: '#e6e8e5'
 
   - id: ul2-h2-color
     title: "H2"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#a3283ff0'
-    default-dark: '#c8e8fce0'
+    default-light: '#17697cf5'
+    default-dark: '#97e0dff2'
 
   - id: ul2-h3-color
     title: "H3"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#896423'
-    default-dark: '#b9daf5de'
+    default-light: '#405874f5'
+    default-dark: '#58bbcbeb'
 
   - id: ul2-h4-color
     title: "H4"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#5a414bf0'
-    default-dark: '#a8d2f0c4'
+    default-light: '#4d6683f2'
+    default-dark: '#8fb0ccdb'
 
   - id: ul2-h5-color
     title: "H5"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#5a414be0'
-    default-dark: '#9bc6e6bf'
+    default-light: '#5a7390eb'
+    default-dark: '#7f9bb5d1'
 
   - id: ul2-h6-color
     title: "H6"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#5a414bcf'
-    default-dark: '#8cb9dab8'
+    default-light: '#67809be0'
+    default-dark: '#6f8aa5c7'
 
   - id: ul2-g-codecolors
     title: "Code colors"
@@ -434,80 +434,80 @@ settings:
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#2a1a22e6'
-    default-dark: '#dcf0ffd6'
+    default-light: '#0d1b2ae6'
+    default-dark: '#dfe0dde0'
 
   - id: ul2-code-background
     title: "Code background"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#b8862f14'
-    default-dark: '#a8d8f014'
+    default-light: '#4058741a'
+    default-dark: '#40587447'
 
   - id: ul2-code-comment
     title: "Code comment"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#5a414bc4'
-    default-dark: '#8cafcdb5'
+    default-light: '#405874cc'
+    default-dark: '#8aa2bbb8'
 
   - id: ul2-code-tag
     title: "Code tag"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#1f8a6f'
-    default-dark: '#7de8d8'
+    default-light: '#217a75'
+    default-dark: '#58bbcb'
 
   - id: ul2-code-string
     title: "Code string"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#3d7a4fd1'
-    default-dark: '#c8ebc8d1'
+    default-light: '#21785fd9'
+    default-dark: '#9fe0c0e0'
 
   - id: ul2-code-keyword
     title: "Code keyword"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#7a4fa0'
-    default-dark: '#b8a0f0'
+    default-light: '#54609e'
+    default-dark: '#9aa8e8'
 
   - id: ul2-code-function
     title: "Code function"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#a3283fd9'
-    default-dark: '#a0d2ffe6'
+    default-light: '#17697cf2'
+    default-dark: '#97e0dfeb'
 
   - id: ul2-code-operator
     title: "Code operator"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#b8862f'
-    default-dark: '#f0d87a'
+    default-light: '#8a6d1f'
+    default-dark: '#e0c98a'
 
   - id: ul2-code-number
     title: "Code number"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#b8862f'
-    default-dark: '#f0d87a'
+    default-light: '#8a6d1f'
+    default-dark: '#e0c98a'
 
   - id: ul2-code-property
     title: "Code property"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#d63d76bf'
-    default-dark: '#a8d8f0cc'
+    default-light: '#405874e6'
+    default-dark: '#66d9d7cc'
 
   - id: ul2-g-shadows
     title: "Shadows & scrollbar"
@@ -520,56 +520,56 @@ settings:
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#5a322824'
-    default-dark: '#0a142399'
+    default-light: '#0d1b2a1f'
+    default-dark: '#040a1299'
 
   - id: ul2-shadow-m-color
     title: "Shadow (medium)"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#5a32282e'
-    default-dark: '#0a1423b2'
+    default-light: '#0d1b2a29'
+    default-dark: '#040a12b2'
 
   - id: ul2-shadow-l-color
     title: "Shadow (large)"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#5a32283d'
-    default-dark: '#0a1423d9'
+    default-light: '#0d1b2a38'
+    default-dark: '#040a12d9'
 
   - id: ul2-modal-shadow-color
     title: "Modal shadow"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#2a1a22cc'
-    default-dark: '#ddeeffcc'
+    default-light: '#0d1b2acc'
+    default-dark: '#040a12cc'
 
   - id: ul2-prompt-shadow-color
     title: "Quick switcher shadow"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#2a1a22b2'
-    default-dark: '#ddeeffb2'
+    default-light: '#0d1b2ab2'
+    default-dark: '#040a12b2'
 
   - id: ul2-scrollbar-thumb
     title: "Scrollbar thumb"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#7d551233'
-    default-dark: '#c8e8ff33'
+    default-light: '#4058744c'
+    default-dark: '#97e0df33'
 
   - id: ul2-scrollbar-thumb-hover
     title: "Scrollbar thumb (hover)"
     type: variable-themed-color
     format: hex
     opacity: true
-    default-light: '#a01d5266'
-    default-dark: '#a8d8f066'
+    default-light: '#17697c66'
+    default-dark: '#66d9d766'
 
   - id: ul2-g-typo
     title: "Typography"
@@ -1752,7 +1752,7 @@ settings:
         value: "ul2-title-icon-none"
 
   - id: ul2-no-hr-snowflake
-    title: "Disable snowflake on horizontal rules (scene break)"
+    title: "Disable crystal ornament on horizontal rules (scene break)"
     type: class-toggle
 
   - id: ul2-no-statusbar-icon
@@ -1920,103 +1920,104 @@ settings:
     --ul2-suggestion-strength: 12%;
     --ul2-modal-title-spacing: 0.03em;
     --ul2-icon-typewriter: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='7' y='2.5' width='10' height='6.5' rx='1'/%3E%3Cpath d='M9.5 5.2h5M9.5 7.2h3'/%3E%3Cpath d='M4 10.6h16'/%3E%3Crect x='3' y='11.8' width='18' height='9.2' rx='2.2'/%3E%3Cpath d='M7 15.4h.01M10.3 15.4h.01M13.7 15.4h.01M17 15.4h.01M8 18.3h8'/%3E%3C/svg%3E");
+    --ul2-icon-crystal: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8.5 4L15.5 2.5L19.5 8L17 15.5L11.5 21.5L5 17.5L4 10.5Z'/%3E%3Cpath d='M8.5 4L10.5 11.5L4 10.5M10.5 11.5L19.5 8M10.5 11.5L11.5 21.5M10.5 11.5L17 15.5'/%3E%3C/svg%3E");
     --ul2-icon-snowflake: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 12L12.0 1.8M12.0 5.6L14.4 3.7M12.0 5.6L9.6 3.7M12 12L3.2 6.9M6.5 8.8L6.0 5.7M6.5 8.8L3.6 10.0M12 12L3.2 17.1M6.5 15.2L3.6 14.0M6.5 15.2L6.0 18.3M12 12L12.0 22.2M12.0 18.4L9.6 20.3M12.0 18.4L14.4 20.3M12 12L20.8 17.1M17.5 15.2L18.0 18.3M17.5 15.2L20.4 14.0M12 12L20.8 6.9M17.5 8.8L20.4 10.0M17.5 8.8L18.0 5.7'/%3E%3C/svg%3E");
 }
 
 .theme-dark {
-    --ul2-base-bg: #0d1821;
-    --ul2-bg-1: #111e2b;
-    --ul2-bg-2: #162435;
-    --ul2-bg-3: #1c2d40;
-    --ul2-bg-4: #243448;
-    --ul2-accent-color: #a8d8f0;
-    --ul2-frost-color: #bddcf2;
-    --ul2-accent-rgb: 168, 216, 240;
-    --ul2-caret-color: var(--ul2-frost-color);
-    --ul2-text-normal: #c5d6e6;
-    --ul2-text-muted: rgba(180, 210, 235, 0.7);
-    --ul2-text-faint: rgba(140, 175, 205, 0.68);
-    --ul2-bold-color: #c5dae6;
-    --ul2-italic-color: rgba(196, 228, 252, 0.86);
-    --ul2-highlight-bg: rgba(168, 216, 240, 0.18);
-    --ul2-link-external: rgba(186, 228, 255, 0.88);
-    --ul2-link-unresolved: rgba(140, 175, 210, 0.68);
-    --ul2-border-faint: rgba(100, 160, 210, 0.18);
-    --ul2-border-soft: rgba(120, 180, 230, 0.32);
-    --ul2-border-glow: rgba(168, 216, 240, 0.5);
-    --ul2-ice-faint: rgba(168, 216, 240, 0.06);
-    --ul2-ice-soft: rgba(168, 216, 240, 0.14);
-    --ul2-ice-medium: rgba(168, 216, 240, 0.28);
-    --ul2-aurora-teal: #7de8d8;
-    --ul2-aurora-violet: #b8a0f0;
-    --ul2-aurora-amber: #f0d87a;
-    --ul2-danger: #f08080;
-    --ul2-success: #80e8c0;
-    --ul2-dialogue-color: #f0d87a;
-    --ul2-comment-color: #7de8d8;
-    --ul2-h1-color: #c4dae5;
-    --ul2-h2-color: rgba(200, 232, 252, 0.88);
-    --ul2-h3-color: rgba(185, 218, 245, 0.87);
-    --ul2-h4-color: rgba(168, 210, 240, 0.77);
-    --ul2-h5-color: rgba(155, 198, 230, 0.75);
-    --ul2-h6-color: rgba(140, 185, 218, 0.72);
-    --ul2-code-normal: rgba(220, 240, 255, 0.84);
-    --ul2-code-background: rgba(168, 216, 240, 0.08);
-    --ul2-code-comment: rgba(140, 175, 205, 0.71);
-    --ul2-code-string: rgba(200, 235, 200, 0.82);
-    --ul2-code-function: rgba(160, 210, 255, 0.9);
-    --ul2-code-property: rgba(168, 216, 240, 0.8);
-    --ul2-shadow-s-color: rgba(10, 20, 35, 0.6);
-    --ul2-shadow-m-color: rgba(10, 20, 35, 0.7);
-    --ul2-shadow-l-color: rgba(10, 20, 35, 0.85);
+    --ul2-base-bg: #0d1b2a;
+    --ul2-bg-1: #111f30;
+    --ul2-bg-2: #15263a;
+    --ul2-bg-3: #1b2c3f;
+    --ul2-bg-4: #26394f;
+    --ul2-accent-color: #66d9d7;
+    --ul2-frost-color: #97e0df;
+    --ul2-accent-rgb: 102, 217, 215;
+    --ul2-caret-color: #97e0df;
+    --ul2-text-normal: #d9dcda;
+    --ul2-text-muted: #dfe0ddad;
+    --ul2-text-faint: #8aa2bbc7;
+    --ul2-bold-color: #eceeeb;
+    --ul2-italic-color: #dfe0dde0;
+    --ul2-highlight-bg: #66d9d72e;
+    --ul2-link-external: #97e0dfe6;
+    --ul2-link-unresolved: #8aa2bbb2;
+    --ul2-border-faint: #58789e47;
+    --ul2-border-soft: #58789e80;
+    --ul2-border-glow: #66d9d780;
+    --ul2-ice-faint: #66d9d70f;
+    --ul2-ice-soft: #66d9d724;
+    --ul2-ice-medium: #66d9d747;
+    --ul2-aurora-teal: #58bbcb;
+    --ul2-aurora-violet: #9aa8e8;
+    --ul2-aurora-amber: #e0c98a;
+    --ul2-danger: #e88a8a;
+    --ul2-success: #7fd8a8;
+    --ul2-dialogue-color: #e0c98a;
+    --ul2-comment-color: #97e0df;
+    --ul2-h1-color: #e6e8e5;
+    --ul2-h2-color: #97e0dff2;
+    --ul2-h3-color: #58bbcbeb;
+    --ul2-h4-color: #8fb0ccdb;
+    --ul2-h5-color: #7f9bb5d1;
+    --ul2-h6-color: #6f8aa5c7;
+    --ul2-code-normal: #dfe0dde0;
+    --ul2-code-background: #40587447;
+    --ul2-code-comment: #8aa2bbb8;
+    --ul2-code-string: #9fe0c0e0;
+    --ul2-code-function: #97e0dfeb;
+    --ul2-code-property: #66d9d7cc;
+    --ul2-shadow-s-color: #040a1299;
+    --ul2-shadow-m-color: #040a12b2;
+    --ul2-shadow-l-color: #040a12d9;
 }
 
 .theme-light {
-    --ul2-base-bg: #faf3ea;
-    --ul2-bg-1: #f6ecdf;
-    --ul2-bg-2: #f2e3d3;
-    --ul2-bg-3: #ecd7c4;
-    --ul2-bg-4: #e3c6b0;
-    --ul2-accent-color: #a01d52;
-    --ul2-frost-color: #7d5512;
-    --ul2-accent-rgb: 214, 61, 118;
-    --ul2-caret-color: var(--ul2-accent-color);
-    --ul2-text-normal: #38282f;
-    --ul2-text-muted: rgba(58, 38, 46, 0.76);
-    --ul2-text-faint: rgba(90, 65, 75, 0.74);
-    --ul2-bold-color: #2a1a22;
-    --ul2-italic-color: rgba(60, 38, 48, 0.92);
-    --ul2-highlight-bg: rgba(214, 61, 118, 0.16);
-    --ul2-link-external: rgba(163, 40, 63, 0.85);
-    --ul2-link-unresolved: rgba(90, 65, 75, 0.74);
-    --ul2-border-faint: rgba(184, 134, 47, 0.22);
-    --ul2-border-soft: rgba(184, 134, 47, 0.38);
-    --ul2-border-glow: rgba(214, 61, 118, 0.55);
-    --ul2-ice-faint: rgba(214, 61, 118, 0.06);
-    --ul2-ice-soft: rgba(214, 61, 118, 0.13);
-    --ul2-ice-medium: rgba(214, 61, 118, 0.26);
-    --ul2-aurora-teal: #1b7962;
-    --ul2-aurora-violet: #7a4fa0;
-    --ul2-aurora-amber: #896423;
+    --ul2-base-bg: #ebecea;
+    --ul2-bg-1: #e4e6e3;
+    --ul2-bg-2: #dfe0dd;
+    --ul2-bg-3: #d2d6d6;
+    --ul2-bg-4: #c4cbcf;
+    --ul2-accent-color: #17697c;
+    --ul2-frost-color: #2b4660;
+    --ul2-accent-rgb: 23, 105, 124;
+    --ul2-caret-color: #17697c;
+    --ul2-text-normal: #152638;
+    --ul2-text-muted: #0d1b2abd;
+    --ul2-text-faint: #28405aad;
+    --ul2-bold-color: #0a1623;
+    --ul2-italic-color: #0d1b2aeb;
+    --ul2-highlight-bg: #58bbcb4c;
+    --ul2-link-external: #266282e6;
+    --ul2-link-unresolved: #405874b2;
+    --ul2-border-faint: #40587433;
+    --ul2-border-soft: #40587461;
+    --ul2-border-glow: #1f879b8c;
+    --ul2-ice-faint: #1f879b0f;
+    --ul2-ice-soft: #1f879b21;
+    --ul2-ice-medium: #1f879b42;
+    --ul2-aurora-teal: #217a75;
+    --ul2-aurora-violet: #54609e;
+    --ul2-aurora-amber: #8a6d1f;
     --ul2-danger: #a3283f;
-    --ul2-success: #3c774d;
-    --ul2-dialogue-color: #896423;
-    --ul2-comment-color: #1b7962;
-    --ul2-h1-color: #2a1a22;
-    --ul2-h2-color: rgba(163, 40, 63, 0.94);
-    --ul2-h3-color: #896423;
-    --ul2-h4-color: rgba(90, 65, 75, 0.94);
-    --ul2-h5-color: rgba(90, 65, 75, 0.88);
-    --ul2-h6-color: rgba(90, 65, 75, 0.81);
-    --ul2-code-normal: rgba(42, 26, 34, 0.9);
-    --ul2-code-background: rgba(184, 134, 47, 0.08);
-    --ul2-code-comment: rgba(90, 65, 75, 0.77);
-    --ul2-code-string: rgba(61, 122, 79, 0.82);
-    --ul2-code-function: rgba(163, 40, 63, 0.85);
-    --ul2-code-property: rgba(214, 61, 118, 0.75);
-    --ul2-shadow-s-color: rgba(90, 50, 40, 0.14);
-    --ul2-shadow-m-color: rgba(90, 50, 40, 0.18);
-    --ul2-shadow-l-color: rgba(90, 50, 40, 0.24);
+    --ul2-success: #2f7a52;
+    --ul2-dialogue-color: #8a6d1f;
+    --ul2-comment-color: #217a75;
+    --ul2-h1-color: #0d1b2a;
+    --ul2-h2-color: #17697cf5;
+    --ul2-h3-color: #405874f5;
+    --ul2-h4-color: #4d6683f2;
+    --ul2-h5-color: #5a7390eb;
+    --ul2-h6-color: #67809be0;
+    --ul2-code-normal: #0d1b2ae6;
+    --ul2-code-background: #4058741a;
+    --ul2-code-comment: #405874cc;
+    --ul2-code-string: #21785fd9;
+    --ul2-code-function: #17697cf2;
+    --ul2-code-property: #405874e6;
+    --ul2-shadow-s-color: #0d1b2a1f;
+    --ul2-shadow-m-color: #0d1b2a29;
+    --ul2-shadow-l-color: #0d1b2a38;
 }
 
 .theme-dark,
@@ -3292,4 +3293,18 @@ body.ul2-title-icon-none .workspace-leaf-content .inline-title::before {
         --ul2-font-size: 16px;
         --ul2-max-width: 100%;
     }
+}
+
+/* Frostwriter: Obsidian-style crystal as the scene-break ornament */
+body:not(.ul2-no-hr-snowflake)
+    :is(
+        .markdown-rendered,
+        .markdown-preview-view,
+        .markdown-source-view.mod-cm6
+    )
+    hr::after {
+    -webkit-mask-image: var(--ul2-icon-crystal);
+    mask-image: var(--ul2-icon-crystal);
+    background-color: var(--ul2-accent-color);
+    opacity: 0.9;
 }
